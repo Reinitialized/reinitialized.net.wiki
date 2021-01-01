@@ -1,0 +1,4 @@
+- Design network map
+- Learn and configure MaaS
+- Rebuild server rack according to map requirements
+- Determine necessary tools to implement Infrastructure as Code
