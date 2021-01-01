@@ -1,4 +1,4 @@
-- [Design network map](#1)
-- [Learn and configure MaaS](#2)
-- [Rebuild server rack according to map requirements](#3)
-- [Determine necessary tools to implement Infrastructure as Code](#4)
+- [Design network map](https://github.com/Reinitialized/reinitialized.net/issues/1)
+- [Learn and configure MaaS](https://github.com/Reinitialized/reinitialized.net/issues/2)
+- [Rebuild server rack according to map requirements](https://github.com/Reinitialized/reinitialized.net/issues/3)
+- [Determine necessary tools to implement Infrastructure as Code](https://github.com/Reinitialized/reinitialized.net/issues/4)
